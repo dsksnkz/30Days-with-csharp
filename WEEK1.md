@@ -1,4 +1,5 @@
 # Week 1, continued: Days 4–7
+**Each day is a new project:** `cd ~/30Days-with-csharp/progress && dotnet new console -o Day04 && cd Day04`. Change the number each day. Day 7 is a bigger project, but still one folder.
 
 ---
 

@@ -2,7 +2,9 @@
 
 A 30-day C# course, built to work with no AI help. Plan on 1–2 hours a day.
 
-**Progress:** Days 1–3 done. **Next up: Day 4.**
+**Progress:** Days 1–10 done. **Next up: Day 11.**
+
+**Every day is its own project.** Make a new folder each day with `dotnet new console -o DayXX`. Only the big projects (Day 7, Day 14, Day 21 and Days 28–30) are bigger, and the capstone runs across three days.
 
 ## Where to go
 
@@ -12,7 +14,10 @@ A 30-day C# course, built to work with no AI help. Plan on 1–2 hours a day.
 | [PORTABLE.md](PORTABLE.md) | Run C# on a Windows laptop where you can't install anything |
 | [REVISION.md](REVISION.md) | Quiz on Days 1–3, with answers |
 | [WEEK1.md](WEEK1.md) | Full lessons for Days 4–7 |
-| [ROADMAP.md](ROADMAP.md) | Goals, key ideas and exercises for Days 8–30 |
+| [WEEK2.md](WEEK2.md) | Days 8–14: classes, inheritance, interfaces, library project |
+| [WEEK3.md](WEEK3.md) | Days 15–21: collections, generics, exceptions, LINQ, expense tracker |
+| [WEEK4.md](WEEK4.md) | Days 22–30: async, APIs, tests, databases, web, capstone |
+| [ROADMAP.md](ROADMAP.md) | All 30 days on one page |
 | [ERRORS.md](ERRORS.md) | What common compiler errors mean and how to fix them |
 | [my-code/](my-code/) | The code you've written so far |
 
@@ -43,7 +48,7 @@ dotnet run
 
 These commands work in Windows PowerShell, macOS and Linux.
 
-Only one file in a project can have top-level code. Rename old experiments so they don't end in `.cs`, or use a new project.
+Only one file in a project can have top-level code. From Day 8 on, put each class in its own file named after it, and keep `Program.cs` for the code that uses them. Don't add a `namespace` line to `Program.cs`.
 
 ## The daily routine
 
@@ -55,7 +60,7 @@ Only one file in a project can have top-level code. Rename old experiments so th
 
 ## Saving your work
 
-Copy your project into `my-code/` first, then run this from the repo folder:
+Make each day's project inside `progress/` (for example `progress/Day12`), then run this from the repo folder:
 
 ```bash
 git add .
