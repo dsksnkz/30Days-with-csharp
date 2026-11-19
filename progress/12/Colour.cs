@@ -1,0 +1,6 @@
+enum Colour
+{
+	Red,
+	Green,
+	Blue
+}
